@@ -107,7 +107,7 @@ Docker Compose
 Installation
 
 Clone the repository:
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/shlokvyas45/cloud-monitoring-dashboard.git
 
 
 Navigate into the project:
